@@ -1,7 +1,7 @@
 # 🧪 Software Quality Assurance Portfolio – Mohammad Badawi
 
 A hub for my QA work across **manual**, **web automation**, **mobile automation** and **API** testing.
-Each project has its own repository with code, documentation (SRS, Test Plan, Test Cases, RTM, Bug Report, Test Summary) and a README.
+Each project lives in its own repository with code, documentation (SRS, Test Plan, Test Cases, RTM, Bug Report, Test Summary) and a README.
 
 ---
 
@@ -9,7 +9,7 @@ Each project has its own repository with code, documentation (SRS, Test Plan, Te
 
 | # | Project | Type | Tools | Repository |
 |---|---------|------|-------|------------|
-| 1 | **ShihabVet.com** – e-commerce store | Manual testing | Excel, Word, PDF | [`ShihabVet-Manual-Testing/`](ShihabVet-Manual-Testing/) |
+| 1 | **ShihabVet.com** – e-commerce store | Manual testing | Excel, Word, PDF | [ShihabVet-Manual-Testing](https://github.com/Mo-Badawi/ShihabVet-Manual-Testing) |
 | 2 | **OrangeHRM** – HR management system | Web automation | Java, Selenium, TestNG, Maven | [OrangeHRM_Automation_Testing](https://github.com/Mo-Badawi/OrangeHRM_Automation_Testing) |
 | 3 | **Tasks.org** – Android to-do app | Mobile automation | Java, Appium, TestNG, Maven | [TasksOrg-Mobile-Automation-Testing](https://github.com/Mo-Badawi/TasksOrg-Mobile-Automation-Testing) |
 | 4 | **Contact List App** – REST API | API testing | Postman | [Contact-List-API-Testing](https://github.com/Mo-Badawi/Contact-List-API-Testing) |
