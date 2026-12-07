@@ -54,5 +54,5 @@ Each project lives in its own repository with code, documentation (SRS, Test Pla
 ## 📬 Contact
 
 - 📧 [mohammadadbadawi@gmail.com](mailto:mohammadadbadawi@gmail.com)
-- 💼 [linkedin.com/in/mohammadadbadawi](https://linkedin.com/in/mohammadadbadawi)
+- 💼 [linkedin.com/in/badawi-mohammad](https://linkedin.com/in/badawi-mohammad)
 - 🐙 [github.com/Mo-Badawi](https://github.com/Mo-Badawi)
