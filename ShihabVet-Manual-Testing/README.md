@@ -15,19 +15,19 @@ This QA project ensures that core features such as registration, login, product 
 - Shopping Cart Operations  
 - Shipping Address Validation  
 - Account Settings & Profile Management  
-- Admin Panel – Order Search & Filters:contentReference[oaicite:6]{index=6}
+- Admin Panel – Order Search & Filters
 
 ---
 
 ## 📂 Deliverables
 All documentation and artifacts are included:
 
-1. **[Software Requirements Specification (SRS)](1-%20ShihabVet%20%20-%20SRS.docx.pdf)**:contentReference[oaicite:7]{index=7}  
-2. **[Test Plan](2-%20ShihabVet.com%20Test%20Plan.pdf)**:contentReference[oaicite:8]{index=8}  
-3. **[Test Cases](3-%20ShihabVet%20Manual%20Testing%20-%20Test%20Cases.pdf)**:contentReference[oaicite:9]{index=9}  
-4. **[Bug Report](4-%20ShihabVet%20Manual%20Testing-%20Bug%20Report.pdf)**:contentReference[oaicite:10]{index=10}  
-5. **[Requirement Traceability Matrix (RTM)](5-%20ShihabVet%20Manual%20Testing%20-%20RTM.pdf)**:contentReference[oaicite:11]{index=11}  
-6. **[Test Summary Report](6-%20ShihabVet%20Manual%20Testing%20-%20Test%20Summary%20Report.pdf)**:contentReference[oaicite:12]{index=12}
+1. **[Software Requirements Specification (SRS)](01_SRS_Document.pdf)**  
+2. **[Test Plan](02_Test_Plan.pdf)**  
+3. **[Test Cases](03_Test_Cases.pdf)**  
+4. **[Bug Report](04_Bug_Report.pdf)**  
+5. **[Requirement Traceability Matrix (RTM)](05_RTM.pdf)**  
+6. **[Test Summary Report](06_Test_Summary_Report.pdf)**
 
 ---
 
@@ -38,7 +38,7 @@ All documentation and artifacts are included:
 - **RAM:** 24GB  
 - **Browsers:** Chrome, Firefox  
 - **Mobile:** Android Emulator (Pixel 7, Android 14)  
-- **Network:** Stable Internet Connection:contentReference[oaicite:13]{index=13}
+- **Network:** Stable Internet Connection
 
 ---
 
@@ -52,7 +52,7 @@ All documentation and artifacts are included:
 ---
 
 ## ✅ Test Execution Summary
-From the **Test Summary Report**:contentReference[oaicite:14]{index=14}:
+From the **Test Summary Report**:
 
 - **Total Test Cases Executed:** 64  
 - **Passed:** 47  
@@ -74,7 +74,7 @@ From the **Test Summary Report**:contentReference[oaicite:14]{index=14}:
 ---
 
 ## ⚠️ Key Defects Found
-From the **Bug Report**:contentReference[oaicite:15]{index=15}:  
+From the **Bug Report**:  
 - **Sign Up Issues:** Weak validation (too long/short passwords, simple-only passwords accepted).  
 - **Cart Issues:** Missing **discount code field** during checkout.  
 - **Shipping Address Issues:** Invalid names, numbers, and phone numbers accepted.  
@@ -86,7 +86,7 @@ From the **Bug Report**:contentReference[oaicite:15]{index=15}:
 ---
 
 ## 📊 Requirement Traceability
-The **RTM** ensures each requirement is mapped to test cases:contentReference[oaicite:16]{index=16}:
+The **RTM** ensures each requirement is mapped to test cases:
 
 - **REQ-001:** User Sign Up → TC-SU-001 … TC-SU-011  
 - **REQ-002:** User Login → TC-LI-001 … TC-LI-005  

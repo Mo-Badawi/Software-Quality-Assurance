@@ -1,91 +1,58 @@
-# 🧪 Software Quality Assurance (SQA) Portfolio – Mohammad Badawi
+# 🧪 Software Quality Assurance Portfolio – Mohammad Badawi
 
-Welcome to my **Software Quality Assurance (SQA) Portfolio** 👋  
-This repository showcases my hands-on experience in **manual**, **automation**, **mobile**, and **API testing** across multiple domains.  
-It includes comprehensive QA documentation, test design artefacts, and project deliverables that demonstrate end-to-end software testing workflows.
-
----
-
-## 🎯 What This Portfolio Demonstrates
-
-✅ **Test Documentation** – SRS, Test Plans, Test Case Design, RTM, Bug Reports, Test Summary Reports  
-✅ **Manual Testing** – Functional, Usability, Regression, and Exploratory Testing  
-✅ **Automation Testing** – Selenium (Java, TestNG, Maven), Appium for Mobile Testing  
-✅ **API Testing** – Postman and REST Assured (Java)  
-✅ **Performance Testing** – JMeter  
-✅ **Tools & Platforms** – Eclipse, Appium, Android Studio, Jira, Trello, GitHub  
+A hub for my QA work across **manual**, **web automation**, **mobile automation** and **API** testing.
+Each project has its own repository with code, documentation (SRS, Test Plan, Test Cases, RTM, Bug Report, Test Summary) and a README.
 
 ---
 
-## 📂 Featured Projects
+## 📂 Projects
 
-### 1. 🛍️ **[ShihabVet – E-commerce Website Testing]** (1-%20Manual%20Testing%20Projects/)
-- Full QA cycle: SRS, Test Plan, Test Cases, Bug Report, RTM, and Test Summary  
-- Manual testing for sign-up, login, cart, checkout, address management, and admin filters  
-- Identified **17 critical defects** (validation issues, broken filters, missing features)
+| # | Project | Type | Tools | Repository |
+|---|---------|------|-------|------------|
+| 1 | **ShihabVet.com** – e-commerce store | Manual testing | Excel, Word, PDF | [`ShihabVet-Manual-Testing/`](ShihabVet-Manual-Testing/) |
+| 2 | **OrangeHRM** – HR management system | Web automation | Java, Selenium, TestNG, Maven | [OrangeHRM_Automation_Testing](https://github.com/Mo-Badawi/OrangeHRM_Automation_Testing) |
+| 3 | **Tasks.org** – Android to-do app | Mobile automation | Java, Appium, TestNG, Maven | [TasksOrg-Mobile-Automation-Testing](https://github.com/Mo-Badawi/TasksOrg-Mobile-Automation-Testing) |
+| 4 | **Contact List App** – REST API | API testing | Postman | [Contact-List-API-Testing](https://github.com/Mo-Badawi/Contact-List-API-Testing) |
 
----
+### 1. 🛍️ ShihabVet.com – Manual Testing
+- Full QA cycle: SRS, Test Plan, Test Cases, Bug Report, RTM and Test Summary Report
+- 64 test cases across sign-up, login, cart, checkout, shipping address, account settings and admin filters
+- **17 defects** found, including weak password validation and a broken admin order filter
 
-### 2. 🧑‍💼 **OrangeHRM – HR Management System Testing**
-- Covered Admin features: Job Titles, Pay Grades, Work Shifts  
-- Created a detailed **Test Plan**, **RTM**, and **100+ test cases**  
-- Manual testing with planned Selenium automation suite
+### 2. 🧑‍💼 OrangeHRM – Selenium Automation
+- Automated Admin module scenarios: Job Titles, Pay Grades, Employment Status, Job Categories, Work Shifts
+- Page setup / teardown in a shared `BaseTest`, suites run through TestNG
+- Complete QA documentation set in `docs/`
 
----
+### 3. 📱 Tasks.org – Appium Mobile Automation
+- Android UI automation on the Pixel 7 emulator
+- Delete and complete-task scenarios: single, multiple, all, from search, cancel flows
+- Team project from a QA bootcamp, with test cases, RTM, bug report and summary
 
-### 3. 📱 **Wikipedia – Mobile App Testing**
-- Appium automation using Android Emulator  
-- Tested workflows: Search, Save Article, Language Switch, Settings  
-- Included RTM and detailed bug reports for each flow  
-
----
-
-### 4. 🧩 **Duolingo – Mobile App Testing**
-- Functional test cases for login, lessons, and notifications  
-- Appium-based UI automation  
-- JMeter scripts to measure app performance (launch time, login, lesson load time)
-
----
-
-### 5. 🔗 **Simple Books API – API Testing**
-- Postman and JMeter test workflows for CRUD operations  
-- Covered orders, authentication, and error-handling scenarios  
-- RTM and automation scripts using REST Assured (Java)
+### 4. 🔗 Contact List App – API Testing
+- Postman collection covering Users and Contacts endpoints (CRUD, login / logout)
+- Positive and negative cases, auth checks, status code and data validation
+- Test Plan and documentation book with test cases and RTM
 
 ---
 
-## 🛠️ Skills Matrix
+## 🛠️ Skills
 
 | Area | Tools / Technologies |
 |------|----------------------|
-| **Test Documentation** | Google Docs, Sheets, Word, Excel, PDF |
-| **Manual Testing** | Web, Mobile, API, Database |
-| **Test Automation** | Selenium (Java, TestNG), Appium |
-| **Performance Testing** | JMeter |
-| **API Testing** | Postman, REST Assured |
-| **Database Testing** | MySQL Workbench |
-| **Version Control** | Git, GitHub |
-| **IDEs & Tools** | Eclipse, VS Code, Android Studio |
-
----
-
-## 👤 About Me
-
-I’m **Mohammad Badawi**, a passionate **Software QA Engineer** dedicated to delivering high-quality, user-focused software through structured and efficient testing practices.
-
-🎓 **Background:** MIS Graduate with IT Administration experience  
-🚀 **Career Goal:** Become a full-stack QA Engineer (Manual + Automation + Performance + API Testing)  
-📚 **Currently Learning:** Selenium POM, Appium Multi-device Testing, Advanced JMeter, SEO for E-Commerce  
-🔮 **Future Focus:** Front-end development to strengthen my understanding of software architecture and enhance my QA capabilities
+| **Test documentation** | SRS, Test Plan, Test Cases, RTM, Bug Reports, Test Summary |
+| **Manual testing** | Functional, usability, regression, exploratory |
+| **Web automation** | Selenium WebDriver, Java, TestNG, Maven |
+| **Mobile automation** | Appium, Android Studio emulator, Appium Inspector |
+| **API testing** | Postman |
+| **Performance testing** | JMeter |
+| **Databases** | SQL, MySQL Workbench, SQL Server |
+| **Tools** | Git, GitHub, Jira, Trello, Eclipse, VS Code |
 
 ---
 
 ## 📬 Contact
 
-📧 **Email:** [mohammadadbadawi@gmail.com](mailto:mohammadadbadawi@gmail.com)  
-💼 **LinkedIn:** [linkedin.com/in/mohammadadbadawi](https://linkedin.com/in/mohammadadbadawi)  
-🐙 **GitHub:** [github.com/Mo-Badawi](https://github.com/Mo-Badawi)
-
----
-
-⭐ *If you find this portfolio useful or inspiring, feel free to star the repository and connect — let’s keep building quality together!*
+- 📧 [mohammadadbadawi@gmail.com](mailto:mohammadadbadawi@gmail.com)
+- 💼 [linkedin.com/in/mohammadadbadawi](https://linkedin.com/in/mohammadadbadawi)
+- 🐙 [github.com/Mo-Badawi](https://github.com/Mo-Badawi)
